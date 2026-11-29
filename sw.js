@@ -20,7 +20,7 @@
 // All paths are RELATIVE: the game is served from /<slug>/ and is also framed
 // by the arcade from a sibling directory.
 
-const VERSION = 'v0.5.2'; // five melodies, and a streak's first star picks which
+const VERSION = 'v0.5.3'; // a new version is taken on open, not on the visit after (arcade/update-on-open.js)
 const PREFIX = 'starswing-';
 const CACHE = `${PREFIX}${VERSION}`;
 
